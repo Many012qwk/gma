@@ -1,0 +1,13 @@
+I0107 09:55:18.842572   11283 load.go:31] Reloading schema and connectors...
+I0107 09:55:18.897200   11283 control.go:94] [/emulator/fdc-quickstart-web 17cf] UpdateResources(): done
+Main schema: sources: schema/schema.gql [2945B] 
+Connector "movie-connector": sources: movie-connector/mutations.gql [2673B] movie-connector/queries.gql [6315B] 
+I0107 09:55:18.947384   11283 codegen.go:80] [connector "movie-connector" javascriptSdk] Generating sources into "/home/user/google/app/src/lib/dataconnect-sdk"
+I0107 09:55:18.957111   11283 collector.go:107] schema extensions wrote into "/home/user/google/dataconnect/.dataconnect/schema"
+Generated sources: main/relation.gql [26964B] main/query.gql [8831B] main/mutation.gql [23905B] prelude.gql [73219B] main/implicit.gql [2031B] main/input.gql [46794B] 
+I0107 09:55:18.957926   11283 collector.go:107] connector "movie-connector" javascriptSdk wrote into "/home/user/google/app/src/lib/dataconnect-sdk"
+Generated sources: index.cjs.js [5867B] .guides/setup.md [580B] .guides/config.json [236B] esm/index.esm.js [5121B] package.json [641B] README.md [59730B] .guides/usage.md [2111B] index.d.ts [13887B] esm/package.json [17B] 
+I0107 09:55:18.958686   11283 installsdk.go:55] Package @movie/dataconnect is already installed. Skipping installation
+I0107 09:55:18.958715   11283 load.go:109] Finished reloading
+I0107 09:55:18.962783   11283 dev.go:104] Listening on address (HTTP + gRPC): 127.0.0.1:50002
+I0107 09:55:19.062224   11283 engine.go:179] [/emulator/fdc-quickstart-web 17cf] ExecuteGraphqlRead IntrospectionQuery: succeeded. 
